@@ -17,11 +17,11 @@ export default function RootLayout({
     <html lang="ja">
       <body className="antialiased">
         <Script
-          src="https://auth.dataviz.jp/lib/supabase.js"
+          src="https://id.data-viz-lectures.com/lib/supabase.v1.js"
           strategy="beforeInteractive"
         />
         <Script
-          src="https://auth.dataviz.jp/lib/dataviz-auth-client.js"
+          src="https://id.data-viz-lectures.com/lib/dataviz-auth-client.v1.js"
           strategy="afterInteractive"
         />
         <Script
